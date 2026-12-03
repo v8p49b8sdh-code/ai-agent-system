@@ -1,0 +1,23 @@
+# AI agent system (Claude Code + OpenClaw)
+
+A small multi-agent automation system I set up on my own Mac using Claude Code and OpenClaw. I built it to learn how to automate research, content and admin work while keeping a person in control of what gets posted or bought.
+
+## The agents
+
+The system has five agents: Crestodian, Scribe, Reel, Ledger and Flip.
+
+Flip looks for graded manga and Dragon Ball Z card arbitrage opportunities on eBay UK and US. It was built to use the eBay developer API, and was waiting for API key approval.
+
+## How it's controlled
+
+Every agent has a manual review step. Nothing is posted, bought or sent until I have checked it. I set it up this way because I would rather an agent be slow than make a mistake in public or with money.
+
+## Current status
+
+This is a working prototype. The scheduled jobs are paused to stay within my Claude usage limits.
+
+## Tools
+
+Claude Code and OpenClaw.
+
+No API keys, passwords or personal data are stored in this repository.
